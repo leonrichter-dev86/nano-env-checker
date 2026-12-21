@@ -1,0 +1,11 @@
+# leonrichter-dev86 local ignores (1d0dc1)
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+dist/
+build/
+*.egg-info/
+.venv/
+*.log
+.mypy_cache/
